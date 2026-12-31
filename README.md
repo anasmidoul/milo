@@ -34,7 +34,7 @@ The widget only loads on the domains listed in the workspace's allowed domains.
 
 It runs on Neon (Postgres + pgvector, Auth, Object Storage, Functions), Vercel, Cloudflare Workers with Durable Objects, and OpenAI. The diagram is in [PRD.md](PRD.md#system). Versions are pinned in [docs/TECH-STACK.md](docs/TECH-STACK.md), and the reasoning behind the main choices is in [docs/adr/](docs/adr/).
 
-## Running it yourself
+## Running it yourselfz
 
 Milo needs accounts on Neon, Cloudflare, Vercel and OpenAI. The free plans of Neon, Cloudflare and Vercel are enough; only OpenAI usage costs money. [docs/SELF-HOSTING.md](docs/SELF-HOSTING.md) walks through setting up each service, local development and the production deploy.
 
